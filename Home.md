@@ -9,22 +9,22 @@ These set of classes will make it easier to maintain joystick controlled logic d
 * [[ActionMap]]
 * [[EventRelay]]
 
-## Autonomous drive system
+### Autonomous drive system
 ```todo: description```
 * [[DriveAuto]]
 * [[ThreeMotorGroup]]
 
-## Autonomous decision making systems
+### Autonomous decision making systems
 ```todo: description```
 * [[Autonomous]]
 * [[GoalOrientedAuto]]
 * [[Goal]]
 
-## Sensor and information systems
+### Sensor and information systems
 ```todo: description```
 * [[RobotLocation]]
 * [[Vision]]
 * [[Logger]]
 
-## Robot subsystem control
+### Robot subsystem control
 ```todo: description and design```
