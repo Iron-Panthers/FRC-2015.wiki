@@ -25,3 +25,6 @@ These set of classes will make it easier to maintain joystick controlled logic d
 * [[RobotLocation]]
 * [[Vision]]
 * [[Logger]]
+
+## Robot subsystem control
+```todo: description and design```
