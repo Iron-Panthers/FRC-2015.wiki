@@ -1,1 +1,10 @@
-## FRC 2015 Wiki
+# FRC 2015 Wiki
+This wiki contains detailed documentation about the behavior of classes and descriptions of expected behaviors for member functions and variables.
+
+### Joystick event system
+These set of classes will make it easier to maintain joystick controlled logic during the teleop phase of the game. The design takes much inspiration from game programming patterns.
+* [[Action]]
+* [[Button]]
+* [[JoystickWrapper]]
+* [[ActionMap]]
+* [[EventRelay]]
