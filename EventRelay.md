@@ -1,0 +1,16 @@
+# EventRelay
+- This class will manage `JoystickWrapper` and `ActionMap`.
+- Every frame, it checks `JoystickWrapper`’s states and uses the associated Buttons to tell `ActionMap` that events have happened to specific `Button`s.
+- `private ActionMap actionMap`
+    - stores the `Action`s that correspond with each `Button`
+- `private JoystickWrapper joyWrap`
+    - handles the joystick and publicizes joystick events
+- `public void checkStates()`
+    - preconditions: `joyWrap` is initialized
+    - postconditions: `joyWrap` is unchanged
+    - This function calls `JoystickWrapper::getStates()` every frame to analyze what Buttons contain values of true for the down, pressed, or up attributes.
+    - Corresponding `Action`s are activated using `ActionMap::buttonEvent(button)`
+- `public ActionMap getMap()`
+    - return: `actionMap`
+- `public EventRelay()`
+    - initializes `joyWrap` and `actionMap` with their respective default constructors
