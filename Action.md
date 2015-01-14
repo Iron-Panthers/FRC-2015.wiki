@@ -1,4 +1,4 @@
-# Action<T>
+# `Action<T>`
 - This class contains a callback function to some function of the robot. It also contains cost, should we want the robot to incorporate some artificial intelligence in autonomous.
 - `private const std::function<T> callback`
   - This stores a call to a some other function in our robot. If that function is a member function, i.e. located in a class, `std::bind` is used to bind an object to this function.
