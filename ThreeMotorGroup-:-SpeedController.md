@@ -5,6 +5,8 @@
   - Stores three motors in those objects.
 - `public ThreeMotorGroup (int portOne, int portTwo, int portThree)`
   - Constructs this class with the PWM channels of each motor controller.
+- `public virtual ~ThreeMotorGroup()`
+  - Does nothing. std::unique_ptr<T> takes care of memory management.
 - `public virtual void Set(float speed, uint8_t syncGroup = 0)`
   - Precondition: `speed `≥ -1.0f && `speed `≤ 1.0f
   - Passes the speed argument to each of the three motor controllers.
