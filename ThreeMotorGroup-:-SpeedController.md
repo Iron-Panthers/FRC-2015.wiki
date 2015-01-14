@@ -12,5 +12,5 @@
   - Averages the speed of the motor controllers and returns the average.
 - `public virtual void Disable()`
   - Calls `SpeedContoller::Disable()` on `one`, `two` and `three`.
-- `public virtual void PIDWrite(float output)
-  - Calls Set() with output as the parameter.
+- `public virtual void PIDWrite(float output)`
+  - Calls `Set()` with `output` as the parameter.
