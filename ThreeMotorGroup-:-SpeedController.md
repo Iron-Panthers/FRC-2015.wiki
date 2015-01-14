@@ -17,4 +17,4 @@
   - Averages the speed of the motor controllers and returns the average.
 
 - `public void Disable()`
-  - Calls `SpeedContoller::Disable()` on one, two and three.
+  - Calls `SpeedContoller::Disable()` on `one`, `two` and `three`.
