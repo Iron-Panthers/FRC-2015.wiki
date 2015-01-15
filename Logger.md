@@ -6,7 +6,7 @@
 - `public static Logger *get()`
   - Returns instance of log.
 
-- `private void log(message)`
+- `public void log(message)`
   - Outputs the message to a .txt file.
 
 - `private static Logger instance`
