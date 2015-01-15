@@ -11,7 +11,7 @@
 
 - `private static Logger instance`
 
-- `private timer`
+- `private Timer timer`
   - Timer from WPILib `Timer`.
   - Time of when action occurred.
 
