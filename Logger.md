@@ -15,7 +15,7 @@
   - Timer from WPILib `Timer`.
   - Time of when action occurred.
 
-- `public RobotLocation`
+- `public RobotLocation loc`
   - Used for logging where action occurred.
 
 - `private std::string fileName`
