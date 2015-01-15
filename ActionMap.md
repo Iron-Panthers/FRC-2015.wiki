@@ -6,7 +6,7 @@
   - Stores pair of button to an action.
   - Buttons and actions stored by register.
 
-- `public void register(Button button, Action action)`
+- `public void associate(Button button, Action action)`
   - Stores `Buttons `and `Action `in `ButtonMap`.
 
 - `public bool eventOcurredFor(Button button)`
