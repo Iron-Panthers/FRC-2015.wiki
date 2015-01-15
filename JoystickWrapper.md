@@ -14,7 +14,7 @@
   - Checks through all `GetRawButton(buttonIndex)`
     - Compares each previous Button state to its current boolean status.
     - If previous down, presssed, up == false AND current boolean == true, then down = true
-- `public const std::array <Button>& getStates()`
+- `public const std::array<Button>& getStates()`
   - Preconditions: `joyButtons `completely initialized
   - Post conditions: `joyButtons `not modified
   - Return: `joyButtons `array
