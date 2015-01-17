@@ -1,4 +1,4 @@
-# ThreeMotorGroup : public SafePWM, public SpeedController
+# ThreeMotorGroup : public SpeedController
 - This class groups three motor controllers together.
 - Robot has three motors on each side, with this class we transform this into practically only two motors for drive.
 - `private std::unique_ptr<Talon> one, two, three`
