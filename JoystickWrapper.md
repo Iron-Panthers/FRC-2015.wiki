@@ -3,7 +3,7 @@
 - This class will wrap the `Joystick `class given by WPILib. It solves the button bouncing, toggling, and holding down.
 - `private Joystick joystick;`
   - This stores the `Joystick `object. This is the only place where the `Joystick `object will be accessible.
-- `private std::array<Button> joyButtons;`
+- `private std::array<JoyButton> joyButtons;`
   - This stores an array of `Buttons`. This object will indirectly store the states of each button.
   - Array indices directly correspond with the `GetRawButton(buttonIndex)` scheme for referencing the buttons.
     - i.e. `joyButtons[Trigger] == joystick.GetRawButton(1)`
