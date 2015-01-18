@@ -4,7 +4,7 @@ This wiki contains detailed documentation about the behavior of classes and desc
 ### Joystick event system
 These set of classes will make it easier to maintain joystick controlled logic during the teleop phase of the game. The design takes much inspiration from game programming patterns.
 * [[Action]]
-* [[Button]]
+* [[JoyButton]]
 * [[JoystickWrapper]]
 * [[ActionMap]]
 * [[EventRelay]]
