@@ -2,7 +2,7 @@
 
 - Stores actions to specific button presses.
 
-- `private std::vector<std::pair<JoyButton, Action>> buttonMap`
+- `private std::map<JoyButton, Action> buttonMap`
   - Stores pair of button to an action.
   - Buttons and actions stored by register.
 
