@@ -1,0 +1,13 @@
+# TwoMotorGroup
+- This class groups organizes two motor controllers together for convenience.
+- `private std::shared_ptr<Talon> one, two`
+  - Stores three motors in those objects.
+- `public TwoMotorGroup(int portOne, int portTwo)`
+  - Constructs this class with the PWM channels of each motor controller.
+- `public ~TwoMotorGroup()`
+  - Does nothing. `std::shared_ptr<T>` takes care of memory management.
+- `public void Set(float speed)`
+  - Precondition: `speed `≥ -1.0f && `speed `≤ 1.0f
+  - Passes the speed argument to each of the three motor controllers.
+- `public float Get()`
+  - Averages the speed of the motor controllers and returns the average.
