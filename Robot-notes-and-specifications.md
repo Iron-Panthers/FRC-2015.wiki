@@ -28,5 +28,6 @@
      - `G -> G, / -> nothing, A -> Signal, + -> 5v, B -> Signal`
      - `G + A, B` (3 pin to one Digital IO, 1/2 pin to another Digital IO)
 - Kit encoders
+
 #### Banner
 - 
