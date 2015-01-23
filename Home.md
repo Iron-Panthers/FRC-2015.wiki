@@ -12,7 +12,7 @@ These set of classes will make it easier to maintain joystick controlled logic d
 ### Autonomous drive system
 ```todo: description```
 * [[DriveAuto]]
-* [[ThreeMotorGroup : SpeedController]]
+* [[TwoMotorGroup]]
 
 ### Autonomous decision making systems
 ```todo: description```
