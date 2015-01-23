@@ -2,6 +2,7 @@
 This wiki contains detailed documentation about the behavior of classes and descriptions of expected behaviors for member functions and variables.
 
 ### Overall robot
+* [[Robot notes and specifications]]
 * [[Robot]]
 
 ### Joystick event system
