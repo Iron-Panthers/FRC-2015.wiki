@@ -1,6 +1,9 @@
 # FRC 2015 Wiki
 This wiki contains detailed documentation about the behavior of classes and descriptions of expected behaviors for member functions and variables.
 
+### Overall robot
+* 
+
 ### Joystick event system
 These set of classes will make it easier to maintain joystick controlled logic during the teleop phase of the game. The design takes much inspiration from game programming patterns.
 * [[Action]]
@@ -10,21 +13,21 @@ These set of classes will make it easier to maintain joystick controlled logic d
 * [[EventRelay]]
 
 ### Autonomous drive system
-```todo: description```
+This set of classes provides easy interfaces for controlling the subsystems of the robot without joystick input.
 * [[DriveAuto]]
 * [[TwoMotorGroup]]
 
 ### Autonomous decision making systems
-```todo: description```
+This set of classes is where the autonomous instructions go.
 * [[Autonomous]]
 * [[GoalOrientedAuto]]
 * [[Goal]]
 
 ### Sensor and information systems
-```todo: description```
+This set of classes puts our robot into context of the real world, as well as logs important information for us to view post match.
 * [[RobotLocation]]
 * [[Vision]]
 * [[Logger]]
 
 ### Robot subsystem control
-```todo: description and design```
+This set of classes comprise the separate modular functions of the robot.
