@@ -12,5 +12,6 @@
 - `public bool eventOcurredFor(JoyButton button)`
   - Accesses `buttonMap `after `JoyButton `is pressed for corresponding `Action`.
   - Param button: checks `buttonMap` for `Action `corresponding to `JoyButton`.
+  - call the action associated with `button` using `action::run()`
   - If corresponding `Action `for `Button` is found, return true.
   - If `Action `for `button` is not found, return false.
