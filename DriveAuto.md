@@ -5,5 +5,5 @@
 - `private const std::shared_ptr<Gyro> gyro`
 - `private const std::unique_ptr<TwoMotorGroup> leftMotors`
 - `private const std::unique_ptr<TwoMotorGroup> rightMotors`
-- `public void move(float feet, float velocity)`
+- `public void move(float feet, float motorVelocity)`
 - `public void axisTurn(float degrees)`
