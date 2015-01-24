@@ -9,7 +9,7 @@
     - preconditions: `joyWrap` is initialized
     - postconditions: `joyWrap` is unchanged
     - This function calls `JoystickWrapper::getStates()` every frame to analyze what JoyButtons contain values of true for the down, pressed, or up attributes.
-    - Corresponding `Action`s are activated using `ActionMap::buttonEvent(JoyButton)`
+    - Corresponding `Action`s are activated using `ActionMap::eventOcurredFor(JoyButton)`
 - `public ActionMap getMap()`
     - return: `actionMap`
 - `public EventRelay()`
