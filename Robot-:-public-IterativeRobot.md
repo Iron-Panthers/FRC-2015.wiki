@@ -1,0 +1,16 @@
+# Robot : public IterativeRobot
+- `private EventRelay relay`
+- `private Autonomous auto`
+- `public Robot()`
+  - This constructor will initialize the above members of the class.
+  - Call RobotLocation::get() to instantiate it.
+- `private void mapJoystick()`
+  - This function accesses the `ActionMap` in `relay` and initializes `Action`s that correspond with `Button`s.
+  - Should be called from the constructor.
+- `public void RobotInit()`
+- `public void AutonomousInit()`
+- `public void AutonomousPeriodic()`
+- `public void TeleopInit()`
+- `public void TeleopPeriodic()`
+- `public void DisabledInit()`
+- `public void DisabledPeriodic()`
