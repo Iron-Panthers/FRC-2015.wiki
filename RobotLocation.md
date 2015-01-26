@@ -1,6 +1,6 @@
 # RobotLocation
 - This class manages all of the sensors of the robot in order to give us an accurate idea of where the robot is relative to the field.
-
+- Since it is a singleton, it is globally accessible.
 - `private const std::unique_ptr<Gyro> gyro`
 - `private const std::unique_ptr<Encoder> left, right`
 - `private std::pair<float, float> pos`
