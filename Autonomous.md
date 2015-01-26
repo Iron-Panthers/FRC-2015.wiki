@@ -1,5 +1,5 @@
 # Autonomous
 - `private DriveAuto drive`
-- `private AxisCamera camera`
+- `private Vision vision`
 - `private SendableChooser autoChoice`
 - `public void run()`
