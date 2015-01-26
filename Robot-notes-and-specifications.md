@@ -3,7 +3,7 @@
 ## Required electronics
 ### To be attached on the electronics board
 | Component                 | Quantity | Length (in) | Width (in) | Height (in) |
-|---------------------------|----------|-------------|------------|-------------|
+|---------------------------|---------:|------------:|-----------:|------------:|
 | Overal eboard size        | x        | todo        | todo       | todo        |
 | Power Distribution Panel  | 1        | todo        | todo       | todo        |
 | roboRIO                   | 1        | todo        | todo       | todo        |
