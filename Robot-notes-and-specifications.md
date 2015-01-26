@@ -1,17 +1,23 @@
 # Robot notes and specifications
 
 ## Required electronics
-- Power Distribution Panel
-- roboRIO
-- Voltage Regulator Module
-- Pneumatics Control Module
-- Battery
-- Router
+### To be attached on the electronics board
+| Component                 | Quantity | Length (in) | Width (in) | Height (in) |
+|---------------------------|----------|-------------|------------|-------------|
+| Overal eboard size        | x        | todo        | todo       | todo        |
+| Power Distribution Panel  | 1        | todo        | todo       | todo        |
+| roboRIO                   | 1        | todo        | todo       | todo        |
+| Voltage Regulator Module  | 1        | todo        | todo       | todo        |
+| Pneumatics Control Module | 1        | todo        | todo       | todo        |
+| Battery                   | 1        | todo        | todo       | todo        |
+| Router                    | 1        | todo        | todo       | todo        |
+| Talon SR                  | 4        | todo        | todo       | todo        |
+
+### Mounted elsewhere on robot
 - Camera
 - LED ring
 - 3 Encoders (wheels and conveyer)
 - ? Double Solenoids
-- 4 Talons (wheels)
 
 ## Wheel sizing
 
