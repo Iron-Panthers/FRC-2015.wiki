@@ -1,4 +1,6 @@
 # FRC 2015 Wiki
+> The first 90% of the code accounts for the first 90% of the development time. The remaining 10% of the code accounts for the other 90% of the development time. 
+
 This wiki contains detailed documentation about the behavior of classes and descriptions of expected behaviors for member functions and variables.
 
 ### Overall robot
