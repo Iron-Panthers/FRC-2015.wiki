@@ -41,7 +41,8 @@ This lists the parts needed for the robot.
 * [[2 Minisims]]
 * [[8 Motors]]
 * [[Driving]]
-/t Gear Shifting
+/t
+Gear Shifting
 * [[Tote Lift]] 
     Two motors and their encoders
     Piston(s)
