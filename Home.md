@@ -39,5 +39,5 @@ This set of classes comprise the separate modular functions of the robot.
 This lists the parts needed for the robot. 
 * [[6 Sims]]
 * [[2 Minisims]]
-    Two motors and their encoders
-    Piston(s)
+* [[Two motors and their encoders]]
+* [[Piston(s)]]
