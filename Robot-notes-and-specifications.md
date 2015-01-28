@@ -5,13 +5,13 @@
 | Component                 | Quantity | Length (in) | Width (in) | Height (in) |
 |---------------------------|---------:|------------:|-----------:|------------:|
 | Overal eboard size        | x        | todo        | todo       | todo        |
-| Power Distribution Panel  | 1        | todo        | todo       | todo        |
-| roboRIO                   | 1        | todo        | todo       | todo        |
-| Voltage Regulator Module  | 1        | todo        | todo       | todo        |
-| Pneumatics Control Module | 1        | todo        | todo       | todo        |
-| Battery                   | 1        | todo        | todo       | todo        |
-| Router                    | 1        | todo        | todo       | todo        |
-| Talon SR                  | 4        | todo        | todo       | todo        |
+| Power Distribution Panel  | 1        | 7.5         | 5          | 1.5         |
+| roboRIO                   | 1        | 5.5         | 5.5        | .75         |
+| Voltage Regulator Module  | 1        | 1.75        | 2          | .75         |
+| Pneumatics Control Module | 1        | 2           | 2.75       | .75         |
+| Battery                   | 1        | 3           | 7          | 6.75        |
+| Router                    | 1        | 4           | 5.5        | 1.25        |
+| Talon SR                  | 4        | 1.75        | 2.75       | 1.5         |
 
 ### Mounted elsewhere on robot
 - Camera
