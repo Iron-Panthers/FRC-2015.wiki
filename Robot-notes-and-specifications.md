@@ -4,7 +4,7 @@
 ### To be attached on the electronics board
 | Component                 | Quantity | Length (in) | Width (in) | Height (in) |
 |---------------------------|---------:|------------:|-----------:|------------:|
-| Overal eboard size        | x        | todo        | todo       | todo        |
+| Overal eboard size        | x        | 19          | 13         | 3           |
 | Power Distribution Panel  | 1        | 7.5         | 5          | 1.5         |
 | roboRIO                   | 1        | 5.5         | 5.5        | .75         |
 | Voltage Regulator Module  | 1        | 1.75        | 2          | .75         |
