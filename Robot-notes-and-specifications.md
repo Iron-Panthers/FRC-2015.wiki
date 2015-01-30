@@ -4,14 +4,14 @@
 ### To be attached on the electronics board
 | Component                 | Quantity | Length (in) | Width (in) | Height (in) |
 |---------------------------|---------:|------------:|-----------:|------------:|
-| Overal eboard size        | x        | 19          | 13         | 3           |
+| Overall eboard size        | x        | 19          | 13         | 3           |
 | Power Distribution Panel  | 1        | 7.5         | 5          | 1.5         |
 | roboRIO                   | 1        | 5.5         | 5.5        | .75         |
 | Voltage Regulator Module  | 1        | 1.75        | 2          | .75         |
 | Pneumatics Control Module | 1        | 2           | 2.75       | .75         |
 | Battery                   | 1        | 3           | 7          | 6.75        |
 | Router                    | 1        | 4           | 5.5        | 1.25        |
-| Talon SR                  | 4        | 1.75        | 2.75       | 1.5         |
+| Talon SR                  | 6        | 1.75        | 2.75       | 1.5         |
 
 ### Mounted elsewhere on robot
 - Camera
