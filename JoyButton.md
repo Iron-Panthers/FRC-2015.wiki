@@ -13,7 +13,7 @@
 - `public bool up`
   - True at the instant a joystick button has been released.
   - False at all other times.
-- `private ButtonNames name`
+- `public ButtonNames name`
   - Stores the enumerated name of what this `Button `represents.
 - `public inline bool operator==(const Button& left, const Button& right)`
   - Compares two `Button `states.
