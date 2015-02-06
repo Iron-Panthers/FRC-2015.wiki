@@ -24,6 +24,10 @@
 ## Constants
 #### Component limits
 #### Speed
+- 0.1 = 14.807
+- 0.3 = 57.99
+- 0.7 = 144.99
+- 1.0 = 209.131
 
 ## Wiring
 #### Encoders
