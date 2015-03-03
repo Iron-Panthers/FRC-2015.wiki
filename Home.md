@@ -32,6 +32,7 @@ This set of classes puts our robot into context of the real world, as well as lo
 * [[Vision]]
 * [[Logger]]
 * [[Dat Gyro]]
+* [[Lidar]]
 
 ### Robot subsystem control
 This set of classes comprise the separate modular functions of the robot.
