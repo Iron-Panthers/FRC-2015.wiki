@@ -6,10 +6,6 @@ This wiki contains detailed documentation about the behavior of classes and desc
 ### Overall robot
 * [[Robot notes and specifications]]
 * [[Robot : public IterativeRobot]]
-* [[6 Sims]]
-* [[2 Minisims]]
-* [[Two motors and their encoders]]
-* [[Piston(s)]]
 
 ### Joystick event system
 These set of classes will make it easier to maintain joystick controlled logic during the teleop phase of the game. The design takes much inspiration from game programming patterns.
